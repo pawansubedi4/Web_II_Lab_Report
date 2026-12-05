@@ -1,4 +1,4 @@
-<?php
+ <?php
 function calculateCars($people){
     if($people%4==0){
         return $people/4;

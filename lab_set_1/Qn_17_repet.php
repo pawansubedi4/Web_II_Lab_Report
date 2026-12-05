@@ -1,4 +1,4 @@
-<?php
+ <?php
 function repetString($str){
     if(strlen($str)<2){
         return $str;

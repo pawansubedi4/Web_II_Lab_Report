@@ -1,4 +1,4 @@
-<?php
+ <?php
 function convertUpper($str){
     if(strlen($str)<3){
         return strtoupper($str);
