@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Student</title>
+</head>
+<body>
+
+    <h2>Add New Student</h2>
+
+    @if($errors->any())
+        @foreach($errors->all() as $error)
+            <p style="color:red">{{ $error }}</p>
+        @endforeach
+    @endif
+
+    <form action="{{ route('students.store') }}" method="POST">
+        @csrf
+
+        Name:
+        <input type="text" name="name" value="{{ old('name') }}">
+        <br><br>
+
+        Email:
+        <input type="email" name="email" value="{{ old('email') }}">
+        <br><br>
+
+        Phone:
+        <input type="text" name="phone" value="{{ old('phone') }}">
+        <br><br>
+
+        Address:
+        <input type="text" name="address" value="{{ old('address') }}">
+        <br><br>
+
+        <button type="submit">Save Student</button>
+    </form>
+
+    <a href="{{ route('students.index') }}">Back</a>
+
+</body>
+</html>
